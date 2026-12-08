@@ -2,7 +2,7 @@
 
 Production-cleanup validation performed on the packaged source tree:
 
-- All production `.cpp` files pass C++20 syntax checking against the captured ABI-4 PluginSDK with Windows calling conventions neutralized for the non-Windows validation host.
+- All production `.cpp` files pass C++20 syntax checking against the captured ABI-5 PluginSDK with Windows calling conventions neutralized for the non-Windows validation host.
 - Timer metadata regression test passes, including Shout/BO/BC configured-skill fallback and finite native expiry semantics.
 - Skills→SkillDesc resolver regression test passes, including ID/index collision, reordered descriptors, ambiguity rejection and BO/BC icon/name witnesses.
 - Loose `buff-hud.txt` override test passes.

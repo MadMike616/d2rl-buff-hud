@@ -1,17 +1,9 @@
-# Buff HUD 1.0.11
+# Buff HUD 1.1.2
 
-Requires D2RLoader with PluginSDK 0.3.0 services / plugin ABI 4. Native hooks remain qualified only for D2R build 93847.
+Windows x64; D2RLoader 1.4.1-beta / Plugin ABI 5.
 
-With the game closed, copy **both** files from `d2rloader/plugins/` into your selected scope:
+Close the game and loader, then copy both `d2rl-buff-panel.dll` and `d2rl-buff-panel.mpq` into `mods/<mod-name>/d2rloader/plugins/`. Install the pair in one plugin scope only. Preserve existing TOML settings and mod-side table/layout overrides.
 
-- Ladder: `<game>/mods/ReimaginedLadder/d2rloader/plugins/`
-- Another mod: `<game>/mods/<mod-name>/d2rloader/plugins/`
-- Global: `<game>/d2rloader/plugins/`
+The companion contains the panel layout and default buff whitelist. The loader compiles its custom table at load time; recipients do not need a compiler or `-txt`. Keep the included license notices.
 
-Keep `d2rl-buff-panel.dll` and `d2rl-buff-panel.mpq` together. Install in one scope only. Include this pair in the ladder bundle; no files need to be added to the mod's MPQ. Keep the included license notices with redistributions.
-
-The companion contains the panel layout and default buff whitelist. D2RLoader compiles the custom TXT table at load time; no linked compiler/game installation or `-txt` launch flag is needed by the recipient. Existing active-mod overrides at the same virtual paths take priority.
-
-Start the game and use `buff-panel status` for the compact production status line. Verify real Fade, Shout/Battle Orders/Battle Command, and resource buffs such as Bone Armor in game.
-
-This fork preserves the upstream author's attribution. Packaging/build verification is not live-game qualification.
+Use `buff-panel status` to inspect the production status. Check real temporary buffs and their expiration timers during gameplay.

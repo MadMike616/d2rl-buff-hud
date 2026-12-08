@@ -1,5 +1,7 @@
 # Buff HUD — D2RLoader plugin
 
+Current release: **1.1.2**. Windows x64; **D2RLoader 1.4.1-beta / Plugin ABI 5**. Built with PluginSDK 0.4.0, pinned to `0c9b99a032c88d6326f791b0b097eec80f943c4e`. Existing native byte/layout validation remains enabled.
+
 A standalone 3×7 temporary-buff HUD and countdown tracker.
 
 ## Acknowledgements
@@ -12,6 +14,7 @@ Huge thank you also goes to [Collin](https://github.com/CollinHerber) for contri
 ## What it provides
 
 - 21 reusable display-only buff slots in a 3×7, lower-left-fill panel.
+- Automatically hides the HUD while the active stash panel is open and restores it when the stash closes.
 - Timed entries with countdowns based on the game's authoritative 25-frame-per-second clock.
 - Resource entries with an optional current/max stat counter (e.g. Bone Armor), independent of time remaining.
 - Automatic icon and localized name discovery using game Skills/SkillDesc and original skill icon atlases (Amazon through Warlock and Global).
@@ -56,7 +59,7 @@ D2RLoader resolves these from the companion. Its normal active-mod overrides sti
 
 ## Building
 
-Requirements: Windows x64, MSVC with the Windows SDK, CMake 3.29+, Ninja for the presets, and [D2RLCompiler](https://github.com/D2RLoader). The SDK is a pinned submodule: **0.3.0, ABI 4**, upstream revision `717f727a0ec52912d1558764345f8fa3453a2bd6` (latest upstream HEAD checked September 29, 2026).
+Requirements: Windows x64, MSVC with the Windows SDK, CMake 3.29+, Ninja for the presets, and [D2RLCompiler](https://github.com/D2RLoader). The SDK is a pinned submodule: **0.3.0, ABI 5**, upstream revision `717f727a0ec52912d1558764345f8fa3453a2bd6` (latest upstream HEAD checked September 29, 2026).
 
 ```powershell
 git submodule update --init --recursive
@@ -130,3 +133,8 @@ Version 1.0.11 reconciles the companion-MPQ packaging work with the production-c
 ## Distributing
 
 Distribute the matching DLL and MPQ together with the supported-game-build information, installation instructions, and included license notices. Preserve upstream attribution. The PluginSDK submodule has its own license.
+
+
+If you redistribute this plugin or a modified version, credit to **MadMike** in your README or release description is appreciated. This credit is optional under the MIT License and is not an additional license condition. MIT's copyright and license notice requirements still apply.
+
+ABI 5 configuration: embedded defaults include `[iht] exclude = false`; existing exclusion choices and settings are retained. A previously absent loader TOML can be created from these defaults on first load.

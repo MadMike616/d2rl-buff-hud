@@ -1,5 +1,14 @@
 # Buff HUD changelog
 
+## 1.1.2 - 2026-12-08
+
+- Update Buff HUD to Plugin ABI 5 while preserving temporary-buff tracking, tooltips and countdowns.
+
+## 1.1.1 — hide HUD while the stash is open (2026-10-10)
+- Hide the Buff HUD while the verified expansion stash panel is visible, then restore it when the stash closes.
+- Reuse the existing build-93847 UI lookup and UI-thread polling, with readable-range and visibility-value checks before reading the stock panel.
+- Set the loader-facing plugin author to MadMike while retaining upstream license and attribution notices.
+
 ## 1.0.11 — companion-MPQ reconciliation and production cleanup (2026-09-29)
 - Reconcile PR #1's companion MPQ/build/distribution architecture with the production runtime from main.
 - Keep native-skill-first timer resolution with configured Shout/Battle Orders/Battle Command fallbacks and finite native expiry.
