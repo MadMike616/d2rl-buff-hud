@@ -2,3 +2,6 @@
 * text=auto
 
 external/D2RLCompiler/D2RLCompiler.exe binary
+
+# Exclude the workspace-only hook inventory template.
+HOOK_INVENTORY_TEMPLATE.md export-ignore

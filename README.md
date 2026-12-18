@@ -41,7 +41,7 @@ Custom buffs are supported through the same table: add the mod's state ID and an
 
 ## Installation
 
-Build from source or head to [releases](https://github.com/Lukaszpg/d2rl-buff-hud/releases). Copy **both** `d2rl-buff-panel.dll` and `d2rl-buff-panel.mpq` into one plugin scope:
+Build from source or head to [releases](https://github.com/MadMike616/d2rl-buff-hud/releases). Copy **both** `d2rl-buff-panel.dll` and `d2rl-buff-panel.mpq` into one plugin scope:
 
 ```text
 <game>/mods/<mod-name>/d2rloader/plugins/
@@ -59,7 +59,7 @@ D2RLoader resolves these from the companion. Its normal active-mod overrides sti
 
 ## Building
 
-Requirements: Windows x64, MSVC with the Windows SDK, CMake 3.29+, Ninja for the presets, and [D2RLCompiler](https://github.com/D2RLoader). The SDK is a pinned submodule: **0.3.0, ABI 5**, upstream revision `717f727a0ec52912d1558764345f8fa3453a2bd6` (latest upstream HEAD checked September 29, 2026).
+Requirements: Windows x64, MSVC with the Windows SDK, CMake 3.29+, Ninja for the presets, and [D2RLCompiler](https://github.com/D2RLoader). The SDK is a pinned submodule: **0.5.0, ABI 5**, upstream revision `8d6bf3633554800f0f870d9ae84fc1935ce223a3` (the revision used by release 1.1.2).
 
 ```powershell
 git submodule update --init --recursive
